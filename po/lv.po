@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: caja-extensions 1.27.0\n"
 "Report-Msgid-Bugs-To: https://github.com/mate-desktop/caja-extensions\n"
 "POT-Creation-Date: 2023-08-31 19:45+0200\n"
-"PO-Revision-Date: 2026-11-19 21:20+0000\n"
+"PO-Revision-Date: 2026-11-30 08:57+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/mate-"
 "desktop/applications/caja-extensions/lv/>\n"
@@ -223,7 +223,7 @@ msgstr "Atvērt kā administratoram"
 
 #: gksu/libcaja-gksu.c:134
 msgid "Opens the file with administrator privileges"
-msgstr "Atver failu ar administratora tiesībām"
+msgstr "Atver datni ar administratora tiesībām"
 
 #: gksu/libcaja-gksu.c:191
 msgid ""
@@ -345,16 +345,16 @@ msgstr ".mainits-izmers"
 #: image-converter/caja-image-resize.ui:398
 #: image-converter/caja-image-rotate.ui:273
 msgid "to file title"
-msgstr "faila nosaukumam"
+msgstr "datnes nosaukumam"
 
 #: image-converter/caja-image-resize.ui:415
 msgid "Resize in place"
-msgstr "Mainīt izmēru oriģinālajam failam"
+msgstr "Mainīt izmēru oriģinālajai datnei"
 
 #: image-converter/caja-image-resize.ui:438
 #: image-converter/caja-image-rotate.ui:313
 msgid "Filename"
-msgstr "Faila nosaukums"
+msgstr "Datnes nosaukums"
 
 #: image-converter/caja-image-resizer.c:287
 #, c-format
@@ -369,7 +369,7 @@ msgstr "<i>Maina izmēru: \"%s\"</i>"
 #: image-converter/caja-image-resizer.c:314
 #: image-converter/caja-image-rotator.c:306
 msgid "Please enter a valid filename suffix!"
-msgstr "Lūdzu, ievadiet derīgu faila nosaukuma piedēkli!"
+msgstr "Lūdzu, ievadiet derīgu datnes nosaukuma piedēkli!"
 
 #: image-converter/caja-image-rotate.ui:19
 msgid "Rotate Images"
@@ -413,7 +413,7 @@ msgstr ".pagriezts"
 
 #: image-converter/caja-image-rotate.ui:290
 msgid "Rotate in place"
-msgstr "Pagriezt oriģinālo failu"
+msgstr "Pagriezt oriģinālo datni"
 
 #: image-converter/caja-image-rotator.c:284
 #, c-format
@@ -522,19 +522,19 @@ msgstr "Sūtīt uz..."
 
 #: sendto/caja-nste.c:80
 msgid "Send file by mail, instant message..."
-msgstr "Sūtīt failu pa e-pastu, tūlītējo ziņojumu..."
+msgstr "Sūtīt datni pa e-pastu, tūlītējo ziņojumu..."
 
 #: sendto/caja-nste.c:85
 msgid "Send files by mail, instant message..."
-msgstr "Sūtīt failus pa e-pastu, tūlītējo ziņojumu..."
+msgstr "Sūtīt datnes pa e-pastu, tūlītējo ziņojumu..."
 
 #: sendto/caja-sendto-command.c:574
 msgid "Files"
-msgstr "Files"
+msgstr "Datnes"
 
 #: sendto/caja-sendto-command.c:794
 msgid "Expects URIs or filenames to be passed as options\n"
-msgstr "Kā opcijas jānodod URI vai failu nosaukumi\n"
+msgstr "Kā opcijas jānodod URI vai datņu nosaukumi\n"
 
 #: sendto/caja-sendto-command.c:816
 #, c-format
@@ -576,7 +576,7 @@ msgid ""
 "Used to store which plugin was used the last time files were sent using "
 "caja-sendto."
 msgstr ""
-"Glabā, kurš spraudnis tika lietots, pēdējo reizi sūtot failus ar caja-sendto."
+"Glabā, kurš spraudnis tika lietots, pēdējo reizi sūtot datnes ar caja-sendto."
 
 #: sendto/org.mate.Caja.Sendto.gschema.xml.in:14
 msgid "Last type of archive used"
@@ -628,7 +628,7 @@ msgstr "E-pasts"
 
 #: sendto/plugins/gajim/gajim.c:422
 msgid "Unable to send file"
-msgstr "Neizdevās nosūtīt failu"
+msgstr "Neizdevās nosūtīt datni"
 
 #: sendto/plugins/gajim/gajim.c:423
 msgid "There is no connection to gajim remote service."
@@ -636,7 +636,7 @@ msgstr "Nav savienojuma ar gajim attālināto servisu."
 
 #: sendto/plugins/gajim/gajim.c:447 sendto/plugins/gajim/gajim.c:487
 msgid "Sending file failed"
-msgstr "Faila nosūtīšana neizdevās"
+msgstr "Datnes nosūtīšana neizdevās"
 
 #: sendto/plugins/gajim/gajim.c:448
 msgid "Recipient is missing."
@@ -784,7 +784,7 @@ msgstr "Ko_mentārs:"
 
 #: share/share-dialog.ui:173
 msgid "_Allow others to create and delete files in this folder"
-msgstr "_Ļaut citiem veidot un dzēst failus šajā mapē"
+msgstr "_Ļaut citiem veidot un dzēst datnes šajā mapē"
 
 #: share/share-dialog.ui:189
 msgid "_Guest access (for people without a user account)"
@@ -856,19 +856,19 @@ msgstr ""
 
 #: wallpaper/caja-wallpaper-extension.c:109
 msgid "Set as wallpaper"
-msgstr "Iestatīt kā darbvirsmas fonu"
+msgstr "Iestatīt kā fona attēlu"
 
 #: wallpaper/caja-wallpaper-extension.c:110
 msgid "Set image as the current wallpaper"
-msgstr "Iestatīt attēlu kā pašreizējo darbvirsmas fonu"
+msgstr "Iestatīt attēlu kā pašreizējo fona attēlu"
 
 #: wallpaper/libcaja-wallpaper.caja-extension.desktop.in.in:5
 msgid "Wallpaper"
-msgstr "Darbvirsmas fons"
+msgstr "Fona attēls"
 
 #: wallpaper/libcaja-wallpaper.caja-extension.desktop.in.in:6
 msgid "Allows to quickly set wallpaper"
-msgstr "Ļauj ātri iestatīt darbvirsmas fonu"
+msgstr "Ļauj ātri iestatīt fona attēlu"
 
 #: wallpaper/libcaja-wallpaper.caja-extension.desktop.in.in:8
 msgid ""
